@@ -1,0 +1,39 @@
+# Terraform working data and state
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+
+# Keep .terraform.lock.hcl under version control for reproducible provider selection.
+
+# AWS credentials and local configuration
+.aws/
+credentials
+
+# Kubernetes client configuration
+kubeconfig
+*.kubeconfig
+.kube/
+
+# Environment files and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor and operating-system artifacts
+.DS_Store
+.vscode/
+.idea/
+
+# Local AI coding-assistant instructions
+AGENTS.md
+CLAUDE.md
+COPILOT.md
+GEMINI.md
+AI_INSTRUCTIONS.md
